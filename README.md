@@ -6,8 +6,10 @@ Supreme Knowledge Foundation Group of Institutions (MAKAUT).
 Shibdas Bhattacharya, Assistant Professor, Department of CSE.
 
 37 lectures in 4 units. Each lecture is one deck (PPTX with speaker notes, and PDF):
-a hook, outcomes, one idea per slide, a local worked example, tested Python, a failure case,
-3 things to remember, 3 quick questions and further reading.
+a hook, why the topic matters and how it follows the last lecture, a one-line definition
+with one input and one output example, outcomes, one idea per slide, a local worked example,
+tested Python, a failure case, 3 things to remember, 3 quick questions and further reading.
+Lecture 1 also opens with the whole subject in a nutshell: text in, meaning out.
 
 | Unit | Topic | Lectures | Folder |
 |---|---|---|---|
